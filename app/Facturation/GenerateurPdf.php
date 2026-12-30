@@ -35,7 +35,7 @@ final class GenerateurPdf
     {
         $document->loadMissing(['client', 'entreprise', 'lignes', 'paiements']);
 
-        $options = new Options();
+        $options = new Options;
         // DejaVu Sans porte les accents français. La police par défaut de la
         // bibliothèque ne les rend pas tous : « émise » s'afficherait « mise ».
         $options->set('defaultFont', 'DejaVu Sans');

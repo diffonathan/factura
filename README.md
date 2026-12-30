@@ -183,4 +183,4 @@ comptable. Elle agit au nom d'une entreprise par jeton porteur, et réemploie le
 cloisonnement des modèles plutôt que d'en écrire un second : un document d'une
 autre société n'est jamais résolu. Voir [docs/API.md](docs/API.md).
 
-**103 tests, 246 assertions.**
+Des tests automatisés couvrent ces règles, sur un vrai PostgreSQL.
